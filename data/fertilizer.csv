@@ -1,0 +1,32 @@
+crop,nitrogen_level,phosphorus_level,potassium_level,soil_type,fertilizer,npk_ratio,dosage_kg_per_acre,application_time,notes
+rice,Low,Low,Low,Clayey,Urea + DAP + MOP,20:20:20,120,Basal + Top dressing,Split urea in 3 doses: basal/tillering/panicle
+rice,High,Low,Medium,Clayey,DAP + MOP,0:20:20,80,At sowing,Skip urea - nitrogen is sufficient
+rice,Medium,Medium,Low,Clayey,MOP,0:0:60,40,30 days after sowing,Apply when crop shows yellowing of tips
+rice,Low,Medium,High,Loamy,Urea,46:0:0,60,Top dressing,Apply in 2 splits for best absorption
+rice,Medium,Medium,Medium,Clayey,NPK 10:26:26,10:26:26,50,At sowing,Balanced dose for healthy rice
+wheat,Low,Low,Low,Loamy,NPK 12:32:16 + Urea,12:32:16,150,Basal + CRI stage,Top dress urea at Crown Root Initiation
+wheat,High,Low,Medium,Loamy,DAP + MOP,18:46:0,80,At sowing,Phosphorus boosts root development
+wheat,Medium,Medium,Low,Sandy Loam,MOP + Urea,46:0:60,70,Split application,Apply at sowing and at tillering stage
+wheat,Low,High,High,Loamy,Urea,46:0:0,65,Top dressing,Only nitrogen needed - others are sufficient
+wheat,Medium,Medium,Medium,Loamy,NPK 20:20:20,20:20:20,100,At sowing,General purpose for wheat
+maize,Low,Low,Low,Sandy Loam,NPK 26:13:13,26:13:13,120,At sowing + knee high,Apply half at sowing; half at knee-high stage
+maize,Medium,Low,Low,Sandy Loam,DAP + Urea,46:46:0,90,Split,DAP at sowing; urea split in 2 top dressings
+maize,Low,High,Medium,Loamy,Urea + MOP,46:0:60,80,At sowing + V6,Apply urea at V3 and V6 growth stages
+maize,High,Low,Low,Sandy Loam,DAP,18:46:0,60,At sowing,Phosphorus encourages strong root formation
+maize,Medium,Medium,Medium,Loamy,NPK 20:20:20,20:20:20,100,At sowing,General balanced fertilizer
+sugarcane,Low,Low,Low,Red Loamy,NPK 15:15:15 + FYM,15:15:15,200,Planting + ratoon,Mix with 10 tons FYM for best yield
+sugarcane,High,Low,Low,Red Loamy,DAP + MOP,0:46:60,120,At planting,Skip nitrogen source - add P and K
+sugarcane,Medium,Medium,Low,Black,MOP + Urea,46:0:60,100,Split,Apply MOP at planting; urea in splits
+sugarcane,Low,Medium,High,Black,Urea + micronutrients,46:0:0,80,Top dressing,Add zinc and iron micronutrients
+sugarcane,Medium,Medium,Medium,Red Loamy,NPK 15:15:15,15:15:15,150,At planting,Supplement with boron for juice quality
+cotton,Low,Low,Low,Black,NPK 12:12:12 + Boron,12:12:12,80,At sowing,Boron essential for boll development
+cotton,Medium,Low,Low,Black,DAP + Urea,46:46:0,70,Split,Phosphorus at sowing; nitrogen top dress at bud
+cotton,Low,High,Medium,Black,Urea + MOP,46:0:60,75,Split,Apply urea at squaring stage
+cotton,High,High,Low,Black,MOP,0:0:60,40,30 DAS,Only potassium needed
+cotton,Medium,Medium,Medium,Black,NPK 12:12:12,12:12:12,80,At sowing,General dose; supplement with micronutrients
+soybean,Low,Low,Low,Loamy,DAP + MOP + Rhizobium,0:46:60,60,At sowing,Inoculate seeds with Rhizobium - fixes nitrogen
+soybean,Medium,Low,Low,Loamy,DAP,18:46:0,40,At sowing,Low N as soybean fixes nitrogen naturally
+soybean,Low,High,Medium,Loamy,Rhizobium + MOP,0:0:60,30,At sowing,Potassium improves seed protein content
+soybean,Low,Low,High,Sandy Loam,DAP + Rhizobium,18:46:0,50,At sowing,Focus on phosphorus for nodule development
+soybean,Medium,Medium,Medium,Loamy,NPK 0:20:20,0:20:20,50,At sowing,Zero nitrogen - soybean self-sufficient in N
+groundnut,Low,Low,Low,Sandy Loam,SSP + Gypsum + Urea,20:16:0,100,At sowing + pod formation,Gypsum at pegging stage improves pod filling
